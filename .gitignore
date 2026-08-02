@@ -1,0 +1,5 @@
+# Outils & fichiers de travail (non publiés)
+_work/
+.DS_Store
+Thumbs.db
+*.log

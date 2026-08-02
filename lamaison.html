@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.classList.add('js');</script>
+    <title>La Maison · Le Port, restaurant à La Chaume (Les Sables-d'Olonne)</title>
+    <meta name="description" content="L'esprit du Port à La Chaume : une cuisine de la mer aux saveurs du monde, une cave nourrie de trente ans de voyage, et une maison face au chenal depuis 1938.">
+    <meta name="keywords" content="Le Port, restaurant La Chaume, Les Sables d'Olonne, cuisine de la mer, criée, vins, grands crus, voyage, depuis 1938">
+    <meta name="author" content="Restaurant Le Port">
+    <!-- TEMPORAIRE : bloque l'indexation Google pendant la phase démo. À retirer une fois le site validé. -->
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="canonical" href="https://florian-teis.github.io/le-port/lamaison.html">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Le Port">
+    <meta property="og:url" content="https://florian-teis.github.io/le-port/lamaison.html">
+    <meta property="og:title" content="La Maison · Le Port, restaurant à La Chaume">
+    <meta property="og:description" content="Une cuisine de la mer aux saveurs du monde et une cave nourrie de voyages, face au chenal depuis 1938.">
+    <meta property="og:image" content="https://florian-teis.github.io/le-port/assets/og-image.jpg">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="La Maison · Le Port">
+    <meta name="twitter:description" content="L'esprit du Port : la mer, les saveurs du monde et les vins de voyage, à La Chaume.">
+    <meta name="twitter:image" content="https://florian-teis.github.io/le-port/assets/og-image.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=4">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "La Maison · Le Port",
+      "url": "https://florian-teis.github.io/le-port/lamaison.html",
+      "about": {
+        "@type": "Restaurant",
+        "name": "Le Port",
+        "url": "https://florian-teis.github.io/le-port/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "24 quai George V",
+          "addressLocality": "Les Sables-d'Olonne",
+          "postalCode": "85100",
+          "addressCountry": "FR"
+        }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://florian-teis.github.io/le-port/"},
+        {"@type": "ListItem", "position": 2, "name": "La Maison", "item": "https://florian-teis.github.io/le-port/lamaison.html"}
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+        <button class="nav-burger" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links nav-left">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="lamaison.html" class="active">La Maison</a></li>
+        </ul>
+        <a href="index.html" class="nav-logo" aria-label="Le Port, retour à l'accueil">
+            <span class="wordmark"><span class="wm-top">Restaurant</span><span class="wm-main">Le Port</span><span class="wm-sub">Depuis 1938</span></span>
+        </a>
+        <ul class="nav-links nav-right">
+            <li><a href="carte.html">La Carte</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-mobile">
+            <a href="index.html">Accueil</a>
+            <a href="lamaison.html" class="active">La Maison</a>
+            <a href="carte.html">La Carte</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="#reserver" class="btn" data-reserve>Réserver une table</a>
+        </div>
+    </nav>
+
+    <!-- SUB-HERO -->
+    <header class="subhero">
+        <div class="subhero-image" data-parallax style="background-image: url('assets/maison-hero.jpg?v=2');"></div>
+        <div class="subhero-content">
+            <p class="subhero-overline fade-up">Le Port · Depuis 1938</p>
+            <h1 class="subhero-title">
+                <span class="mask-reveal"><span>La</span></span>
+                <span class="mask-reveal" style="--reveal-delay: 0.15s"><span><em>Maison</em></span></span>
+            </h1>
+        </div>
+    </header>
+
+    <!-- INTRO -->
+    <section class="chef-intro">
+        <p class="chef-intro-overline fade-up">L'esprit</p>
+        <blockquote class="chef-intro-quote fade-up" style="--reveal-delay: 0.15s">
+            « J'ai rapporté de mes voyages<br>
+            de quoi remplir <em>une carte, et une cave.</em> »
+        </blockquote>
+        <p class="chef-intro-author fade-up" style="--reveal-delay: 0.4s">Le patron du Port</p>
+    </section>
+
+    <!-- SPLIT 1 — L'envie -->
+    <section class="chef-split">
+        <div class="chef-split-inner">
+            <div class="chef-split-image scale-reveal">
+                <img src="assets/histoire.jpg" alt="Une histoire de famille, aux Sables-d'Olonne" class="scale-reveal-img">
+            </div>
+            <div class="chef-split-content">
+                <p class="chef-split-overline fade-up">Notre histoire</p>
+                <h2 class="chef-split-title fade-up" style="--reveal-delay: 0.1s">
+                    Une maison<br>de la <em>Chaume</em>
+                </h2>
+                <div class="chef-split-text">
+                    <p class="lead fade-up" style="--reveal-delay: 0.2s">
+                        Tout commence avec les saveurs de l'enfance : un père chef-restaurateur
+                        aux Sables, et les plats mijotés d'une grand-mère qui régalait toute la famille.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.3s">
+                        De ces racines est née une passion qui a pris tout son sens à Bordeaux,
+                        avant de mener aux quatre coins du monde : de Londres à Hong Kong, de New
+                        York à Tokyo, plus de trente ans dans l'univers des Grands Crus.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.4s">
+                        Aujourd'hui, cette mémoire de goûts et de voyages revient à la maison,
+                        sur les quais de la Chaume, dans l'assiette comme dans le verre.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL BLEED 1 -->
+    <section class="chef-fullbleed">
+        <div class="chef-fullbleed-image" data-parallax style="background-image: url('assets/maison-fullbleed-1.jpg?v=2');"></div>
+        <div class="chef-fullbleed-overlay"></div>
+        <div class="chef-fullbleed-quote">
+            <blockquote class="fade-up">
+                « Mon cœur balance entre deux terres :<br>
+                les vignobles de l'Anjou et <em>l'océan vendéen.</em> »
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- SPLIT 2 — Le produit -->
+    <section class="chef-split reverse">
+        <div class="chef-split-inner">
+            <div class="chef-split-image scale-reveal">
+                <img src="assets/maison-split-2.jpg?v=2" alt="Une ruelle fleurie de la Chaume" class="scale-reveal-img">
+            </div>
+            <div class="chef-split-content">
+                <p class="chef-split-overline fade-up">Le produit</p>
+                <h2 class="chef-split-title fade-up" style="--reveal-delay: 0.1s">
+                    La criée<br>à <em>deux pas</em>
+                </h2>
+                <div class="chef-split-text">
+                    <p class="fade-up" style="--reveal-delay: 0.2s">
+                        À la Chaume, la mer n'est jamais loin. Le poisson arrive du jour,
+                        les coquillages sont choisis à la criée toute proche, et la carte
+                        se réécrit au gré de la pêche.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.3s">
+                        Selon la marée et la saison, certains plats apparaissent une semaine
+                        puis s'effacent. C'est cette part d'imprévu qui tient la cuisine en
+                        éveil et fait revenir, encore et encore.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.4s">
+                        Une exigence simple : le frais, le juste, le vrai, du bateau à l'assiette.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTRE ENGAGEMENT -->
+    <section class="valeurs">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-overline center fade-up">Notre engagement</p>
+                <h2 class="section-title fade-up" style="--reveal-delay: 0.1s">La mer, le monde,<br><em>fait maison</em></h2>
+            </div>
+            <div class="valeurs-grid">
+                <article class="valeur fade-up" style="--reveal-delay: 0.1s">
+                    <span class="valeur-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12c3-5 9-5 12 0-3 5-9 5-12 0z"/><path d="M15 12c2-2 4-2 6 0-2 2-4 2-6 0z"/><circle cx="8" cy="11.4" r="0.6" fill="currentColor" stroke="none"/></svg></span>
+                    <h3 class="valeur-title">Poissons de la criée</h3>
+                    <p class="valeur-text">La pêche locale, choisie au jour le jour. Une carte qui suit la marée, les saisons et les arrivages.</p>
+                </article>
+                <article class="valeur fade-up" style="--reveal-delay: 0.25s">
+                    <span class="valeur-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span>
+                    <h3 class="valeur-title">Les saveurs du monde</h3>
+                    <p class="valeur-text">Des touches rapportées d'ailleurs, glissées dans une cuisine de la mer : lait de coco, épices douces, agrumes et herbes fraîches.</p>
+                </article>
+                <article class="valeur fade-up" style="--reveal-delay: 0.4s">
+                    <span class="valeur-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l-1 6.5a3 3 0 0 1-6 0z"/><path d="M12 16v4"/><path d="M9 20.5h6"/></svg></span>
+                    <h3 class="valeur-title">Une cave nourrie de voyages</h3>
+                    <p class="valeur-text">Une cave curieuse, née de mille rencontres, et un conseil sincère pour trouver le bon accord, du verre à la bouteille.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL BLEED 2 -->
+    <section class="chef-fullbleed">
+        <div class="chef-fullbleed-image" data-parallax style="background-image: url('assets/maison-fullbleed-2.jpg');"></div>
+        <div class="chef-fullbleed-overlay"></div>
+        <div class="chef-fullbleed-quote">
+            <blockquote class="fade-up">
+                « Chaque assiette, une escale ;<br>
+                chaque verre, un <em>voyage.</em> »
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- SPLIT 3 — L'accueil -->
+    <section class="chef-split">
+        <div class="chef-split-inner">
+            <div class="chef-split-image scale-reveal">
+                <img src="assets/maison-split-3.jpg" alt="L'art de recevoir au Port" class="scale-reveal-img">
+            </div>
+            <div class="chef-split-content">
+                <p class="chef-split-overline fade-up">L'accueil</p>
+                <h2 class="chef-split-title fade-up" style="--reveal-delay: 0.1s">
+                    À votre<br><em>table</em>
+                </h2>
+                <div class="chef-split-text">
+                    <p class="fade-up" style="--reveal-delay: 0.2s">
+                        On vous reçoit toute l'année comme on aime être reçu : sans façon,
+                        avec le sourire et le goût du détail, du premier bonjour au
+                        dernier café.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.3s">
+                        Aux côtés du Chef Cuisinier et de l'équipe en salle, on vous raconte
+                        un plat, on vous conseille un verre, on vous propose une carte inspirée
+                        de nos expériences, de nos passions et de nos voyages.
+                    </p>
+                    <p class="fade-up" style="--reveal-delay: 0.4s">
+                        Le mieux, c'est encore de pousser la porte : le reste appartient à la table.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="chef-closing">
+        <p class="chef-closing-text fade-up">
+            « Aux Sables, on vient pour l'océan.<br>
+            À la Chaume, on revient pour la table. »
+        </p>
+        <p class="fade-up" style="--reveal-delay: 0.2s">
+            <a href="carte.html" class="btn">Découvrir la carte</a>
+        </p>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer class="footer" id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo" aria-label="Le Port"><span class="wordmark light"><span class="wm-top">Restaurant</span><span class="wm-main">Le Port</span><span class="wm-sub">Depuis 1938</span></span></a>                <div class="footer-social">
+                    <a href="https://www.instagram.com/restaurant.leport/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.9.07s-3.63 0-4.9-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.6 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.21 8.8 2.2 12 2.2zm0 1.8c-3.15 0-3.52.01-4.76.07-.9.04-1.38.19-1.7.32-.43.16-.74.36-1.06.68-.32.32-.52.63-.68 1.06-.13.32-.28.8-.32 1.7C3.21 8.48 3.2 8.85 3.2 12s.01 3.52.07 4.76c.04.9.19 1.38.32 1.7.16.43.36.74.68 1.06.32.32.63.52 1.06.68.32.13.8.28 1.7.32 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.38-.19 1.7-.32.43-.16.74-.36 1.06-.68.32-.32.52-.63.68-1.06.13-.32.28-.8.32-1.7.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.19-1.38-.32-1.7a2.85 2.85 0 00-.68-1.06 2.85 2.85 0 00-1.06-.68c-.32-.13-.8-.28-1.7-.32C15.52 4.01 15.15 4 12 4zm0 3.06A4.94 4.94 0 1112 17a4.94 4.94 0 010-9.88zm0 1.8a3.14 3.14 0 100 6.28 3.14 3.14 0 000-6.28zm5.14-.96a1.15 1.15 0 110 2.3 1.15 1.15 0 010-2.3z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/p/Restaurant-Le-Port-61578229681262/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5h2.5V5.5H14c-2 0-3.4 1.5-3.4 3.6v1.6H8.3V14h2.3v6h3v-6h2.4l.4-3.3h-2.8V9.3c0-.5.3-.8.9-.8z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Adresse</h4>
+                <ul>
+                    <li>24 quai George V</li>
+                    <li>85100 Les Sables-d'Olonne</li>
+                    <li>Quartier de la Chaume</li>
+                    <li style="margin-top: 1rem;">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Restaurant+Le+Port+24+quai+George+V+Les+Sables-d%27Olonne" target="_blank" rel="noopener">Itinéraire →</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Horaires</h4>
+                <ul>
+                    <li>Service le <span class="accent">midi & le soir</span></li>
+                    <li>Fermé le mardi</li>
+                    <li>Basse saison : dîner les week-ends</li>
+                    <li style="margin-top: 1rem; color: rgba(255,255,255,0.5);">Réservation conseillée</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+33251320752">02 51 32 07 52</a></li>
+                    <li><a href="mailto:leportlachaume@gmail.com">leportlachaume@gmail.com</a></li>
+                    <li style="margin-top: 1rem;">
+                        <a href="#reserver" class="link-discrete" data-reserve>Réserver une table</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Restaurant Le Port · Tous droits réservés</p>
+            <p>Les Sables-d'Olonne · La Chaume · Depuis 1938</p>
+        </div>
+    </footer>
+
+    <!-- Bouton flottant « Réserver une table » -->
+    <a href="#reserver" class="reserve-fab" data-reserve aria-label="Réserver une table">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1V3a1 1 0 0 1 1-1zM5 9v10h14V9H5z"/></svg>
+        <span>Réserver une table</span>
+    </a>
+
+    <script>
+        const nav = document.querySelector('.nav');
+        const setNav = () => nav.classList.toggle('scrolled', window.scrollY > 70);
+        window.addEventListener('scroll', setNav, { passive: true });
+        setNav();
+
+        const burger = document.querySelector('.nav-burger');
+        burger.addEventListener('click', () => {
+            const open = nav.classList.toggle('open');
+            burger.classList.toggle('open', open);
+            burger.setAttribute('aria-expanded', open);
+            document.body.style.overflow = open ? 'hidden' : '';
+        });
+        document.querySelectorAll('.nav-mobile a').forEach(a => a.addEventListener('click', () => {
+            nav.classList.remove('open'); burger.classList.remove('open'); document.body.style.overflow = '';
+        }));
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -80px 0px' });
+        document.querySelectorAll('.fade-up, .mask-reveal, .scale-reveal, .clip-reveal').forEach(el => revealObserver.observe(el));
+
+        const parallaxElements = document.querySelectorAll('[data-parallax]');
+        let ticking = false;
+        function applyParallax() {
+            const vh = window.innerHeight;
+            parallaxElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.bottom > -200 && rect.top < vh + 200) {
+                    const center = rect.top + rect.height / 2;
+                    const offset = (vh / 2 - center) * 0.16;
+                    el.style.transform = `translate3d(0, ${offset}px, 0)`;
+                }
+            });
+            ticking = false;
+        }
+        window.addEventListener('scroll', () => {
+            if (!ticking) { window.requestAnimationFrame(applyParallax); ticking = true; }
+        }, { passive: true });
+        applyParallax();
+    </script>
+    <script src="reservation.js"></script>
+</body>
+</html>

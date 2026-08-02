@@ -1,0 +1,9 @@
+# Site vitrine — version de démonstration partagée par lien.
+# Lecture autorisée (pour les aperçus WhatsApp / Messenger / Discord…),
+# mais les pages restent en « noindex » : elles n'apparaîtront pas dans Google
+# tant que le site n'est pas validé. Pour le rendre visible sur Google,
+# retirer les balises <meta name="robots" content="noindex"> des 3 pages.
+User-agent: *
+Allow: /
+
+Sitemap: https://florian-teis.github.io/le-port/sitemap.xml
